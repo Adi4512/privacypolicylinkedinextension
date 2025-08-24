@@ -10,4 +10,4 @@ No data is sent to external servers.
 
 We do not sell or transfer any user data to third parties.
 
-If you have any questions, contact: [your email].
+If you have any questions, contact: adityasharma4510@gmail.com
